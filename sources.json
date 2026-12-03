@@ -1,6 +1,6 @@
 {
   "project": "合规公版书源（GongBan ShuYuan）",
-  "updated_at": "2026-12-01T19:39:00Z",
+  "updated_at": "2026-12-03T00:45:17Z",
   "summary": {
     "total": 30,
     "ok": 0,
@@ -22,8 +22,8 @@
       "category": "四大名著",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 0,
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+      "http_code": 503,
+      "reason": "HTTP 503"
     },
     {
       "title": "水浒传",
@@ -112,8 +112,8 @@
       "category": "古典小说",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 0,
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+      "http_code": 503,
+      "reason": "HTTP 503"
     },
     {
       "title": "警世通言",
@@ -193,8 +193,8 @@
       "category": "经史子集",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 0,
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+      "http_code": 503,
+      "reason": "HTTP 503"
     },
     {
       "title": "菜根谭",
@@ -256,8 +256,8 @@
       "category": "现代公版·鲁迅",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 0,
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+      "http_code": 503,
+      "reason": "HTTP 503"
     },
     {
       "title": "朝花夕拾",
