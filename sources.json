@@ -1,10 +1,10 @@
 {
   "project": "合规公版书源（GongBan ShuYuan）",
-  "updated_at": "2026-12-04T03:22:52Z",
+  "updated_at": "2026-12-05T10:58:20Z",
   "summary": {
     "total": 30,
-    "ok": 0,
-    "fail": 30
+    "ok": 26,
+    "fail": 4
   },
   "results": [
     {
@@ -12,45 +12,45 @@
       "url": "https://www.gutenberg.org/ebooks/24264",
       "category": "四大名著",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "西游记",
       "url": "https://www.gutenberg.org/ebooks/23962",
       "category": "四大名著",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "水浒传",
       "url": "https://www.gutenberg.org/ebooks/23863",
       "category": "四大名著",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "三国演义",
       "url": "https://www.gutenberg.org/ebooks/23950",
       "category": "四大名著",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "儒林外史",
       "url": "https://www.gutenberg.org/ebooks/24032",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "老残游记",
@@ -58,35 +58,35 @@
       "category": "古典小说",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "http_code": 504,
+      "reason": "HTTP 504"
     },
     {
       "title": "镜花缘",
       "url": "https://www.gutenberg.org/ebooks/25377",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "封神演义",
       "url": "https://www.gutenberg.org/ebooks/23910",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "东周列国志",
       "url": "https://www.gutenberg.org/ebooks/25349",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "官场现形记",
@@ -94,8 +94,8 @@
       "category": "古典小说",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "http_code": 504,
+      "reason": "HTTP 504"
     },
     {
       "title": "二十年目睹之怪现状",
@@ -103,161 +103,161 @@
       "category": "古典小说",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "http_code": 504,
+      "reason": "HTTP 504"
     },
     {
       "title": "孽海花",
       "url": "https://www.gutenberg.org/ebooks/25128",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "警世通言",
       "url": "https://www.gutenberg.org/ebooks/24141",
       "category": "话本传奇",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "醒世恒言",
       "url": "https://www.gutenberg.org/ebooks/24239",
       "category": "话本传奇",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "喻世明言",
       "url": "https://www.gutenberg.org/ebooks/27582",
       "category": "话本传奇",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "初刻拍案惊奇",
       "url": "https://www.gutenberg.org/ebooks/57248",
       "category": "话本传奇",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "二刻拍案惊奇",
       "url": "https://www.gutenberg.org/ebooks/26729",
       "category": "话本传奇",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "论语",
       "url": "https://www.gutenberg.org/ebooks/23839",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "道德经",
       "url": "https://www.gutenberg.org/ebooks/7337",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "庄子",
       "url": "https://www.gutenberg.org/ebooks/59709",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "孙子兵法",
       "url": "https://www.gutenberg.org/ebooks/23864",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "菜根谭",
       "url": "https://www.gutenberg.org/ebooks/24050",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "世说新语",
       "url": "https://www.gutenberg.org/ebooks/24047",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "山海经",
       "url": "https://www.gutenberg.org/ebooks/25288",
       "category": "经史子集",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "史记",
       "url": "https://www.gutenberg.org/ebooks/24226",
       "category": "史籍",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "左传",
       "url": "https://www.gutenberg.org/ebooks/24136",
       "category": "史籍",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "诗经",
       "url": "https://www.gutenberg.org/ebooks/23873",
       "category": "诗词歌赋",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "呐喊",
       "url": "https://www.gutenberg.org/ebooks/27166",
       "category": "现代公版·鲁迅",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "朝花夕拾",
@@ -265,17 +265,17 @@
       "category": "现代公版·鲁迅",
       "site": "gutenberg",
       "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "http_code": 504,
+      "reason": "HTTP 504"
     },
     {
       "title": "野草",
       "url": "https://www.gutenberg.org/ebooks/25242",
       "category": "现代公版·鲁迅",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 503,
-      "reason": "HTTP 503"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     }
   ]
 }
