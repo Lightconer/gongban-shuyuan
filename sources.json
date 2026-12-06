@@ -1,10 +1,10 @@
 {
   "project": "合规公版书源（GongBan ShuYuan）",
-  "updated_at": "2026-12-05T10:58:20Z",
+  "updated_at": "2026-12-06T10:38:22Z",
   "summary": {
     "total": 30,
-    "ok": 26,
-    "fail": 4
+    "ok": 29,
+    "fail": 1
   },
   "results": [
     {
@@ -57,9 +57,9 @@
       "url": "https://www.gutenberg.org/ebooks/23850",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 504,
-      "reason": "HTTP 504"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "镜花缘",
@@ -93,18 +93,18 @@
       "url": "https://www.gutenberg.org/ebooks/54756",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 504,
-      "reason": "HTTP 504"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "二十年目睹之怪现状",
       "url": "https://www.gutenberg.org/ebooks/24099",
       "category": "古典小说",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 504,
-      "reason": "HTTP 504"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "孽海花",
@@ -228,9 +228,9 @@
       "url": "https://www.gutenberg.org/ebooks/24226",
       "category": "史籍",
       "site": "gutenberg",
-      "status": "ok",
-      "http_code": 200,
-      "reason": ""
+      "status": "fail",
+      "http_code": 504,
+      "reason": "HTTP 504"
     },
     {
       "title": "左传",
@@ -264,9 +264,9 @@
       "url": "https://www.gutenberg.org/ebooks/25271",
       "category": "现代公版·鲁迅",
       "site": "gutenberg",
-      "status": "fail",
-      "http_code": 504,
-      "reason": "HTTP 504"
+      "status": "ok",
+      "http_code": 200,
+      "reason": ""
     },
     {
       "title": "野草",
